@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="YADAV VIKASH की आधिकारिक व्यक्तिगत वेबसाइट। परिचय, शिक्षा, कौशल और संपर्क।">
+<meta name="author" content="YADAV VIKASH">
+<title>YADAV VIKASH | Official Website</title>
+<style>
+:root{--ink:#172033;--muted:#667085;--accent:#b7791f;--paper:#f7f8fb;--card:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+header{background:linear-gradient(135deg,#111827,#26354d);color:white;padding:18px 6%;position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:1.2px;font-size:1.1rem}.nav{display:flex;gap:18px;flex-wrap:wrap}.nav a{color:#e5e7eb;text-decoration:none;font-size:.92rem}.nav a:hover{color:#f6c76b}
+button{border:1px solid #d6a84f;background:#f6c76b;color:#172033;border-radius:24px;padding:9px 16px;font-weight:700;cursor:pointer}
+main{max-width:1050px;margin:auto;padding:34px 20px 60px}.hero{border-radius:24px;padding:58px 28px;background:linear-gradient(135deg,#fff,#f4ead8);text-align:center;box-shadow:0 12px 35px #18223512}
+.avatar{width:150px;height:150px;border-radius:50%;margin:0 auto 18px;object-fit:cover;object-position:center 25%;display:block;border:4px solid white;box-shadow:0 5px 18px #0002}
+h1{font-size:clamp(2rem,6vw,3.5rem);margin:5px 0;color:#172033;letter-spacing:1px}.tagline{color:var(--muted);font-size:1.1rem;margin:8px 0 20px}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.actions a{display:inline-block;text-decoration:none;padding:10px 18px;border-radius:24px;background:#172033;color:white}.actions a.secondary{background:white;color:#172033;border:1px solid #d5d9e1}
+section{margin-top:28px}.section-card{background:var(--card);padding:26px;border-radius:18px;box-shadow:0 6px 24px #1822350b}h2{margin:0 0 14px;font-size:1.45rem}.accent{width:52px;height:4px;border-radius:4px;background:var(--accent);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.item{padding:16px;border:1px solid #e8eaf0;border-radius:14px}.item strong{display:block;margin-bottom:4px}.muted{color:var(--muted)}.skills{display:flex;gap:10px;flex-wrap:wrap}.chip{padding:8px 13px;background:#f4ead8;border-radius:20px;font-size:.95rem}
+footer{text-align:center;padding:26px 15px;color:#667085;font-size:.9rem}
+@media(max-width:600px){header{position:static}.nav{gap:12px}.hero{padding:40px 18px}.section-card{padding:20px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">YADAV VIKASH</div>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#about" data-hi="परिचय" data-en="About">परिचय</a>
+    <a href="#education" data-hi="शिक्षा" data-en="Education">शिक्षा</a>
+    <a href="#skills" data-hi="कौशल" data-en="Skills">कौशल</a>
+    <a href="#contact" data-hi="संपर्क" data-en="Contact">संपर्क</a>
+  </nav>
+  <button id="langBtn" type="button" onclick="toggleLanguage()">English</button>
+</header>
+<main>
+  <div class="hero">
+    <img class="avatar" src="yadav-vikash-profile.jpg" alt="YADAV VIKASH profile photo">
+    <h1>YADAV VIKASH</h1>
+    <p class="tagline" data-hi="मेरी आधिकारिक व्यक्तिगत वेबसाइट" data-en="My Official Personal Website">मेरी आधिकारिक व्यक्तिगत वेबसाइट</p>
+    <div class="actions">
+      <a href="#about" data-hi="मेरे बारे में जानें" data-en="Know More About Me">मेरे बारे में जानें</a>
+      <a class="secondary" href="#contact" data-hi="संपर्क करें" data-en="Get in Touch">संपर्क करें</a>
+    </div>
+  </div>
+
+  <section id="about" class="section-card">
+    <h2 data-hi="मेरा परिचय" data-en="About Me">मेरा परिचय</h2><div class="accent"></div>
+    <p data-hi="नमस्कार! मेरा नाम YADAV VIKASH है। यह मेरी आधिकारिक व्यक्तिगत वेबसाइट है। यहाँ आप मेरी शैक्षणिक पृष्ठभूमि, कौशल और मेरी गतिविधियों से जुड़ी जानकारी देख सकते हैं।" data-en="Hello! My name is YADAV VIKASH. This is my official personal website. Here you can learn about my educational background, skills, and activities.">नमस्कार! मेरा नाम YADAV VIKASH है। यह मेरी आधिकारिक व्यक्तिगत वेबसाइट है। यहाँ आप मेरी शैक्षणिक पृष्ठभूमि, कौशल और मेरी गतिविधियों से जुड़ी जानकारी देख सकते हैं।</p>
+  </section>
+
+  <section id="education" class="section-card">
+    <h2 data-hi="मेरी शिक्षा" data-en="Education">मेरी शिक्षा</h2><div class="accent"></div>
+    <div class="grid">
+      <div class="item"><strong data-hi="स्नातक — हिंदी" data-en="Bachelor of Arts — Hindi">स्नातक — हिंदी</strong><span class="muted">IGNOU | 2022–2025</span><br><span data-hi="प्राप्तांक: 63.04%" data-en="Score: 63.04%">प्राप्तांक: 63.04%</span></div>
+      <div class="item"><strong data-hi="इंटरमीडिएट" data-en="Intermediate">इंटरमीडिएट</strong><span class="muted">BSEB Patna | 2020–2022</span><br><span data-hi="प्राप्तांक: 74.6%" data-en="Score: 74.6%">प्राप्तांक: 74.6%</span></div>
+      <div class="item"><strong data-hi="मैट्रिक" data-en="Matriculation">मैट्रिक</strong><span class="muted">CBSE | 2019–2020</span><br><span data-hi="प्राप्तांक: 64.4%" data-en="Score: 64.4%">प्राप्तांक: 64.4%</span></div>
+    </div>
+  </section>
+
+  <section id="skills" class="section-card">
+    <h2 data-hi="मेरे कौशल" data-en="My Skills">मेरे कौशल</h2><div class="accent"></div>
+    <div class="skills">
+      <span class="chip" data-hi="कंप्यूटर ज्ञान" data-en="Computer Knowledge">कंप्यूटर ज्ञान</span>
+      <span class="chip" data-hi="स्मार्ट वर्किंग" data-en="Smart Working">स्मार्ट वर्किंग</span>
+    </div>
+  </section>
+
+  <section id="contact" class="section-card">
+    <h2 data-hi="संपर्क" data-en="Contact">संपर्क</h2><div class="accent"></div>
+    <p data-hi="व्यक्तिगत या व्यावसायिक संपर्क के लिए नीचे अपना सार्वजनिक ईमेल और सोशल मीडिया लिंक जोड़ें।" data-en="For personal or professional enquiries, add your public email address and social media links below.">व्यक्तिगत या व्यावसायिक संपर्क के लिए नीचे अपना सार्वजनिक ईमेल और सोशल मीडिया लिंक जोड़ें।</p>
+    <p class="muted" data-hi="ईमेल और सोशल मीडिया लिंक: जल्द जोड़े जाएंगे।" data-en="Email and social media links: To be added.">ईमेल और सोशल मीडिया लिंक: जल्द जोड़े जाएंगे।</p>
+  </section>
+</main>
+<footer>© <span id="year"></span> YADAV VIKASH · <span data-hi="सर्वाधिकार सुरक्षित" data-en="All rights reserved">सर्वाधिकार सुरक्षित</span></footer>
+<script>
+let language="hi";
+function toggleLanguage(){
+  language=language==="hi"?"en":"hi";
+  document.documentElement.lang=language;
+  document.querySelectorAll("[data-hi][data-en]").forEach(el=>{el.textContent=el.dataset[language];});
+  document.getElementById("langBtn").textContent=language==="hi"?"English":"हिंदी";
+}
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
